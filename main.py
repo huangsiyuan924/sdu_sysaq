@@ -202,7 +202,10 @@ def main():
 
             print(f"\n--- 正在处理任务: '{title}' ({i}/{j}) ---")
 
-            get_studyid_path = f"/api/study/{i}/{j}"
+            if i == 10:
+                get_studyid_path = f"/api/video_study/{j}"
+            else:
+                get_studyid_path = f"/api/study/{i}/{j}"
             print(get_studyid_path)
             try:
                 get_timestamp = int(time.time() * 1000)
